@@ -14,6 +14,11 @@
 
 body {
     background-color: #050505;
+    background-image: url('../build/assets/strangerthings.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: #fff;
     font-family: 'Courier New', monospace;
     /* CAMBIO IMPORTANTE: Permitimos que la página crezca si el panel central crece */
