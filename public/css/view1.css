@@ -194,20 +194,20 @@ body{
     gap: 20px; 
 }
 
-/* Estilo para los botones JUGAR/REGISTRAR (Aplica a los nuevos IDs) */
+/* Estilo para los botones JUGAR/REGISTRAR */
 #botonjugar_login, #botonjugar_register {
     position: absolute; 
-    transform: none; 
     cursor: pointer;
     padding: 15px 30px;
     background: rgba(0, 0, 0, 0.7);
     border: 3px solid #e20000;
     border-radius: 10px;
-    top: 50.4%;
-    left: 68%;
+    top: 65%;
+    left: 75%;
+    transform: translate(-50%, -50%);
     z-index: 8;
-    height: 90px;
-    width: 460px;
+    height: 80px;
+    width: 320px;
     font-size: 2em;
     font-weight: bold;
 }
@@ -220,14 +220,18 @@ body{
     position: absolute; 
     z-index: 15; 
     pointer-events: none;
-    width: 20px; 
+    width: 1000px; 
     height: auto;
-    top: 57.3%;   
-    left: 56%;  
+    top: 64%;   
+    left: 75%;  
     transform: translate(-50%, -50%); 
 }
+#demogorgon-wrapper img {
+    width: 100%;
+    height: auto;
+}
 
-/* Estilo del Cuadro de Texto (Aplica a los nuevos IDs) */
+/* Estilo del Cuadro de Texto */
 #cuadrotexto_login, #cuadrotexto_register {
     background: rgba(0, 0, 0, 0.7);
     border: 3px solid #e20000;
@@ -236,9 +240,12 @@ body{
     color: #e20000;
     font-size: 2em;
     position: absolute;
-    top: 51%;
-    left: 13.5%;
-    height: 50px;
+    top: 65%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    height: 80px;
+    width: 320px;
+    box-sizing: border-box;
 }
 
 /* Selector específico para asegurar que el placeholder sea visible y rojo */
@@ -263,7 +270,7 @@ body{
     will-change: transform;
     
     /* Posicionamiento del avatar */
-    top: 37%;
+    top: 38%;
     left: 25%;
     transform: translate(-50%, -50%);
     z-index: 10;

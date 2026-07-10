@@ -6,7 +6,7 @@ export default defineConfig({
         laravel({
             input: [
                 'resources/css/wheelfireclub.css',
-                'resources/js/postit.js'
+                'resources/js/app.js'
             ],
             refresh: true,
         }),

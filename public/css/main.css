@@ -165,7 +165,7 @@ body {
     border-radius: 15px;
     padding: 15px;
     box-shadow: 0 0 25px rgba(139, 0, 0, 0.3);
-    height: 50%;
+    flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -223,7 +223,7 @@ body {
     justify-content: space-between;
     padding: 0 10px;
     flex-shrink: 0;
-    height: 50%;
+    flex: 1;
 }
 
 /* Avatar */
@@ -244,15 +244,19 @@ body {
     height: 100%;
 }
 .marco-ruleta { 
-    width: 240px; 
-    height: 240px; 
+    width: 25vh; 
+    height: 25vh; 
+    min-width: 160px;
+    min-height: 160px;
+    max-width: 240px;
+    max-height: 240px;
     position: relative; 
     margin-bottom: 10px; 
 }
 #ruleta { width: 100%; height: 100%; transition: transform 4s cubic-bezier(0.1, 0.7, 0.1, 1); pointer-events: none; }
 #ruleta img { width: 100%; height: 100%; transform: scale(1.02); }
-#flecha { position: absolute; bottom: -35px; left: 50%; transform: translateX(-50%); font-size: 45px; color: #ffd700; z-index: 10; text-shadow: 0 0 10px #ff0000; }
-#btnGirar { background: linear-gradient(180deg, #b30000, #800000); color: white; border: 2px solid #ff3333; padding: 12px 30px; font-size: 1.3rem; font-weight: bold; cursor: pointer; border-radius: 5px; box-shadow: 0 0 15px #ff0000; font-family: inherit; transition: 0.2s;margin-top:10px;}
+#flecha { position: absolute; bottom: -10%; left: 50%; transform: translateX(-50%); font-size: 35px; color: #ffd700; z-index: 10; text-shadow: 0 0 10px #ff0000; }
+#btnGirar { background: linear-gradient(180deg, #b30000, #800000); color: white; border: 2px solid #ff3333; padding: 10px 25px; font-size: 1.1rem; font-weight: bold; cursor: pointer; border-radius: 5px; box-shadow: 0 0 15px #ff0000; font-family: inherit; transition: 0.2s; margin-top:5px;}
 #btnGirar:hover:not(:disabled) { transform: scale(1.05); filter: brightness(1.2); }
 #btnGirar:disabled { filter: grayscale(1); opacity: 0.6; cursor: not-allowed; }
 
